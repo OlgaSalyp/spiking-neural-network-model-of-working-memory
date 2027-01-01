@@ -73,7 +73,7 @@ Katori, Y., Sakamoto, K., Saito, N., Tanji, J., Mushiake, H., & Aihara, K. (2011
 
 Wei, M., Liu, J., Wang, H., Li, Q., & Dong, G.-H. (2026). Fragmented learning from short videos modulates neural activity and connectivity during memory retrieval. npj Science of Learning, 11, Article 15. https://www.nature.com/articles/s41539-025-00399-y
 
-Project status: Exploratory prototype — under development.
+Project status: Exploratory prototype,under development.
 
 ## Citation
 
